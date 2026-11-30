@@ -1,6 +1,6 @@
 # USB Device Detection and Security Monitoring System
 
-This CIS4365 project monitors USB storage devices on Windows, records connection
+I created this application for my CIS4365 project which monitors USB storage devices on Windows, records connection
 and removal activity in SQLite, identifies unapproved devices, displays alerts,
 and provides a dashboard for reviewing events and approving known devices.
 
@@ -17,11 +17,12 @@ administrator.
 ## Start the application
 
 1. Extract the project folder to the Windows computer.
-2. Double-click `run_monitor.bat`.
-3. Connect or remove a USB flash drive and allow up to three seconds for the
+2. Extract __pycache__.rar and data.rar before running the program.
+3. Double-click `run_monitor.bat`.
+4. Connect or remove a USB flash drive and allow up to three seconds for the
    dashboard to update.
-4. Open **Known Devices**, select the device, and choose **Approve Selected**.
-5. Use **Export Events CSV** to save a report.
+5. Open **Known Devices**, select the device, and choose **Approve Selected**.
+6. Use **Export Events CSV** to save a report.
 
 From Command Prompt, the equivalent command is:
 
